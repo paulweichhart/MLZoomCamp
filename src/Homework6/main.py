@@ -66,3 +66,10 @@ for depth in [10, 15, 20, 25]:
 	
 		y_pred_3 = rf3.predict(X_val)
 		print(f" { depth } | { estimator } | { root_mean_squared_error(y_val, y_pred_3) } ")
+rf3 = RandomForestRegressor(n_estimators=10, max_depth=20, random_state=1)
+rf3.fit(X_train, y_train)
+		
+y_pred = rf3.predict(X_val)
+
+importances = pd.Series(rf3.feature_importances_, index=dv.get_feature_names_out())
+print(f"# 5. Feature Importances\n{ importances.sort_values(ascending=False) }")
