@@ -2,7 +2,7 @@
   "actions" : {
     "run" : {
       "enabled" : true,
-      "script" : "python3 src\/Homework8\/main.py"
+      "script" : "python3 src\/Homework9\/main.py"
     }
   },
   "openLogOnRun" : "finish",

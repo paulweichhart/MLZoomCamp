@@ -14,4 +14,3 @@ torch.backends.cudnn.benchmark = False
 device = torch.device("cpu")
 
 import torch.nn as nn
-
